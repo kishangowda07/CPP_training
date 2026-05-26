@@ -1,0 +1,21 @@
+#include <iostream>
+#include <string>
+void greetUser(std::string name);
+double calculateArea(double length, double width = 5.0);
+int add(int a, int b);
+double add(double a, double b);
+void incrementByValue(int x);
+void incrementByReference(int &x);
+int main() {
+    greetUser("ALICE");
+    std::cout << "Area (10.0 * 3.0): " << calculateArea(10.0, 3.0) << std::endl;
+    std::cout << "Adding doubles: " << add(5.5, 10.2) << std::endl;
+    int number = 10;
+    std::cout << "\nOriginal number" << number << std::endl;
+    incrementByValue(number);
+    std::cout << "After pass-by-value: " << number << std::endl;
+    incrementByReference(number);
+    std::cout << "After pass-by-reference: " << number << std::endl;
+
+    return 0;
+}   
